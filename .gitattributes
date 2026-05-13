@@ -1,0 +1,10 @@
+*.rawgit filter=lfs diff=lfs merge=lfs -text
+*.pnggit filter=lfs diff=lfs merge=lfs -text
+*.hufgit filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.exegit filter=lfs diff=lfs merge=lfs -text
+lfs filter=lfs diff=lfs merge=lfs -text
+track filter=lfs diff=lfs merge=lfs -text
+*.jpggit filter=lfs diff=lfs merge=lfs -text
+*.rlegit filter=lfs diff=lfs merge=lfs -text
+*.bwrgit filter=lfs diff=lfs merge=lfs -text
